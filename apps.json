@@ -38,15 +38,15 @@
       "id": "com.android.mgstxNF",
       "packageName": "com.android.mgstxNF",
       "name": "Xuper Tv NF",
-      "versionName": "4.35.1",
-      "versionCode": 43501,
+      "versionName": "4.35.2",
+      "versionCode": 43502,
       "category": "TV Apps",
       "description": "Aplicación Xuper Tv NF lista para TV Box.",
       "changelog": "",
       "icon": "icons/com.android.mgstxNF.png",
-      "apkUrl": "https://github.com/Vik2k15/venteveo/releases/download/Hornerin/XuperTv-NF-v4.35.1-ModByNF.apk",
-      "sha256": "0b76f3891d858fa55b9ad6fffef4f47a4cdeee910f036d6b3322287130b9b333",
-      "sizeBytes": 51374730,
+      "apkUrl": "https://github.com/Vik2k15/venteveo/releases/download/xupertempo/Xuper.Tv.NF_4.35.2-Temporal.apk",
+      "sha256": "c4ad7904ce2aea5feb779ce22ae700ec25bb56c307500ea03a1a32c26599b689",
+      "sizeBytes": 54216149,
       "minSdk": 19,
       "supportedAbis": [
         "arm64-v8a",
@@ -54,15 +54,15 @@
         "x86",
         "x86_64"
       ],
-      "publishedAt": "2026-11-17T20:20:29Z",
-      "releaseTag": "Hornerin",
+      "publishedAt": "2026-12-02T00:10:10Z",
+      "releaseTag": "xupertempo",
       "pinned": false,
       "variants": [
         {
           "abi": "universal",
-          "url": "https://github.com/Vik2k15/venteveo/releases/download/Hornerin/XuperTv-NF-v4.35.1-ModByNF.apk",
-          "sha256": "0b76f3891d858fa55b9ad6fffef4f47a4cdeee910f036d6b3322287130b9b333",
-          "sizeBytes": 51374730,
+          "url": "https://github.com/Vik2k15/venteveo/releases/download/xupertempo/Xuper.Tv.NF_4.35.2-Temporal.apk",
+          "sha256": "c4ad7904ce2aea5feb779ce22ae700ec25bb56c307500ea03a1a32c26599b689",
+          "sizeBytes": 54216149,
           "minSdk": 19
         }
       ]
