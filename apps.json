@@ -161,6 +161,37 @@
           "minSdk": 21
         }
       ]
+    },
+    {
+      "id": "com.netxxus.vip",
+      "packageName": "com.netxxus.vip",
+      "name": "Xuper Hydra",
+      "versionName": "4.99.81",
+      "versionCode": 49981,
+      "category": "TV Apps",
+      "description": "Aplicación Xuper Hydra lista para TV Box.",
+      "changelog": "",
+      "icon": "icons/com.netxxus.vip.png",
+      "apkUrl": "https://github.com/Vik2k15/venteveo/releases/download/hydra/XHF.apk",
+      "sha256": "c80fdfa1b2d46d23570c39831299847bbb6d81f642d6c5fd05ac8f296a5ee2ae",
+      "sizeBytes": 46654340,
+      "minSdk": 19,
+      "supportedAbis": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "publishedAt": "2026-12-04T23:37:17Z",
+      "releaseTag": "hydra",
+      "pinned": false,
+      "variants": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/Vik2k15/venteveo/releases/download/hydra/XHF.apk",
+          "sha256": "c80fdfa1b2d46d23570c39831299847bbb6d81f642d6c5fd05ac8f296a5ee2ae",
+          "sizeBytes": 46654340,
+          "minSdk": 19
+        }
+      ]
     }
   ]
 }
