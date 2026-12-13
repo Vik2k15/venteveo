@@ -99,6 +99,37 @@
       ]
     },
     {
+      "id": "com.gm.xupertv",
+      "packageName": "com.gm.xupertv",
+      "name": "Xuper",
+      "versionName": "5.2.0",
+      "versionCode": 50200,
+      "category": "TV Apps",
+      "description": "Aplicación Xuper lista para TV Box.",
+      "changelog": "",
+      "icon": "icons/com.gm.xupertv.png",
+      "apkUrl": "https://github.com/Vik2k15/venteveo/releases/download/xuperGM/Xuper_Tv_GM_v2.3.apk",
+      "sha256": "25d3c282f2348b0fd932205724b5a345cbabd901cfc84f33edbf4872ac64ecdc",
+      "sizeBytes": 29617622,
+      "minSdk": 19,
+      "supportedAbis": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "publishedAt": "2026-12-13T23:41:59Z",
+      "releaseTag": "xuperGM",
+      "pinned": false,
+      "variants": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/Vik2k15/venteveo/releases/download/xuperGM/Xuper_Tv_GM_v2.3.apk",
+          "sha256": "25d3c282f2348b0fd932205724b5a345cbabd901cfc84f33edbf4872ac64ecdc",
+          "sizeBytes": 29617622,
+          "minSdk": 19
+        }
+      ]
+    },
+    {
       "id": "com.hornero.tvstore",
       "packageName": "com.hornero.tvstore",
       "name": "Hornero Store",
