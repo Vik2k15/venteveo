@@ -66,6 +66,37 @@
       ]
     },
     {
+      "id": "com.gm.telelatino",
+      "packageName": "com.gm.telelatino",
+      "name": "Tele Latino",
+      "versionName": "5.46.8",
+      "versionCode": 54608,
+      "category": "TV Apps",
+      "description": "Aplicación Tele Latino lista para TV Box.",
+      "changelog": "",
+      "icon": "icons/com.gm.telelatino.png",
+      "apkUrl": "https://github.com/Vik2k15/venteveo/releases/download/xuperGM/Telelatino_GM_LOCAL.apk",
+      "sha256": "bdf182d00f769ce8ac5a8b3ee78a77e02e0aaee6901b2c6ffc6d722b8e682be9",
+      "sizeBytes": 34690684,
+      "minSdk": 19,
+      "supportedAbis": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "publishedAt": "2026-12-19T05:22:29Z",
+      "releaseTag": "xuperGM",
+      "pinned": false,
+      "variants": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/Vik2k15/venteveo/releases/download/xuperGM/Telelatino_GM_LOCAL.apk",
+          "sha256": "bdf182d00f769ce8ac5a8b3ee78a77e02e0aaee6901b2c6ffc6d722b8e682be9",
+          "sizeBytes": 34690684,
+          "minSdk": 19
+        }
+      ]
+    },
+    {
       "id": "com.hornero.tvstore",
       "packageName": "com.hornero.tvstore",
       "name": "Hornero Store",
