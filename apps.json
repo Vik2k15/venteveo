@@ -2,6 +2,70 @@
   "storeName": "Hornero Store",
   "apps": [
     {
+      "id": "app.netmirror.netmirrornew",
+      "packageName": "app.netmirror.netmirrornew",
+      "name": "Netflix",
+      "versionName": "9.81.0",
+      "versionCode": 1,
+      "category": "TV Apps",
+      "description": "Aplicación Netflix lista para TV Box.",
+      "changelog": "",
+      "icon": "icons/app.netmirror.netmirrornew.png",
+      "apkUrl": "https://github.com/Vik2k15/venteveo/releases/download/netmir/Netflix.Premium.v9.81.0.apk",
+      "sha256": "e7f80e4df132be093f3658941d3c94a31ba568cd1694af24771ae372dbe4595d",
+      "sizeBytes": 52289281,
+      "minSdk": 24,
+      "supportedAbis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "publishedAt": "2026-11-17T20:22:06Z",
+      "releaseTag": "netmir",
+      "pinned": false,
+      "variants": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/Vik2k15/venteveo/releases/download/netmir/Netflix.Premium.v9.81.0.apk",
+          "sha256": "e7f80e4df132be093f3658941d3c94a31ba568cd1694af24771ae372dbe4595d",
+          "sizeBytes": 52289281,
+          "minSdk": 24
+        }
+      ]
+    },
+    {
+      "id": "com.example.maglinktv.net",
+      "packageName": "com.example.maglinktv.net",
+      "name": "MagLink Flow TV",
+      "versionName": "3.0",
+      "versionCode": 30,
+      "category": "TV Apps",
+      "description": "Aplicación MagLink Flow TV lista para TV Box.",
+      "changelog": "",
+      "icon": "icons/com.example.maglinktv.net.png",
+      "apkUrl": "https://github.com/Vik2k15/venteveo/releases/download/apk/MagLink-Flow-TV.apk",
+      "sha256": "dd5ddebf4d3d53c3a346cab54312969dc96b9b7a0cb04ef301d06fb9cce79775",
+      "sizeBytes": 36231225,
+      "minSdk": 23,
+      "supportedAbis": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "publishedAt": "2026-11-17T06:20:21Z",
+      "releaseTag": "apk",
+      "pinned": false,
+      "variants": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/Vik2k15/venteveo/releases/download/apk/MagLink-Flow-TV.apk",
+          "sha256": "dd5ddebf4d3d53c3a346cab54312969dc96b9b7a0cb04ef301d06fb9cce79775",
+          "sizeBytes": 36231225,
+          "minSdk": 23
+        }
+      ]
+    },
+    {
       "id": "com.hornero.tvstore",
       "packageName": "com.hornero.tvstore",
       "name": "Hornero Store",
@@ -28,6 +92,40 @@
           "sha256": "50707417dab645297db24cdd0a8f0056fb0a5f3dde3188223f946e678b40fd99",
           "sizeBytes": 2122421,
           "minSdk": 23
+        }
+      ]
+    },
+    {
+      "id": "com.magmaplayer",
+      "packageName": "com.magmaplayer",
+      "name": "Magma",
+      "versionName": "1.0.9",
+      "versionCode": 10,
+      "category": "TV Apps",
+      "description": "Aplicación Magma lista para TV Box.",
+      "changelog": "",
+      "icon": "icons/com.magmaplayer.png",
+      "apkUrl": "https://github.com/Vik2k15/venteveo/releases/download/Magmarin/Magma.apk",
+      "sha256": "3e4c793948926fcb3e8b69c21991ab334da1dfff012a9642a3aeda6634237c8e",
+      "sizeBytes": 20399536,
+      "minSdk": 21,
+      "supportedAbis": [
+        "arm64-v8a",
+        "armeabi",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "publishedAt": "2026-11-17T20:19:53Z",
+      "releaseTag": "Magmarin",
+      "pinned": false,
+      "variants": [
+        {
+          "abi": "universal",
+          "url": "https://github.com/Vik2k15/venteveo/releases/download/Magmarin/Magma.apk",
+          "sha256": "3e4c793948926fcb3e8b69c21991ab334da1dfff012a9642a3aeda6634237c8e",
+          "sizeBytes": 20399536,
+          "minSdk": 21
         }
       ]
     },
